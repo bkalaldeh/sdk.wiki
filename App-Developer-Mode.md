@@ -2,8 +2,28 @@ App developer mode enables plugin developers to reroute their plugin source to u
 
 Rerouting a plugin source allows the developer to test real device features that cannot be tested inside the plugin tester. It also allows quick refresh for testing while developing without having to publish every time.
 
-Enabling Developer Mode:
+## Enabling Developer Mode:
 
 1. Assign a language entry for "Dev Mode" in "Language Settings" page To enable developer mode option on the device or clear it to disable it. Remember to publish your changes and for the app to get the updated content for it enable / disable developer mode.
 
 ![devMode-CP Setting](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/devMode/devMode-CP.png)
+
+2. Enable the developer mode option on the device by going to Menu => App Settings => (Developer Mode Option) 
+
+![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/devMode/devMode-Device.png)
+
+## Rerouting Plugins:
+
+1. After setting up your development environment ([How to setup your development environment](https://github.com/BuildFire/sdk/wiki/How-to-setup-your-development-environment)) you need to give access to your plugin source files by exposing SDK via a web server (HTTP / HTTPS).
+
+> You can use a simple web server such as node JS 'http-server' https://www.npmjs.com/package/http-server.
+
+> Make sure that there is no firewall blocking incoming connections from the device.
+
+2. To reroute the source of plugin simply expand developer mode actions
+
+![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/devMode/devMode-Marker.png)
+
+3. Click on the code "</>" icon and specify your web server url and the folder name that is hosted inside SDK/plugin/
+
+![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/devMode/devMode-Settings.png)
