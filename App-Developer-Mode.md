@@ -4,4 +4,6 @@ Rerouting a plugin source allows the developer to test real device features that
 
 Enabling Developer Mode:
 
+1. Assign a language entry for "Dev Mode" in "Language Settings" page To enable developer mode option on the device or clear it to disable it. Remember to publish your changes and for the app to get the updated content for it enable / disable developer mode.
+
 ![devMode-CP Setting](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/devMode/devMode-CP.png)
