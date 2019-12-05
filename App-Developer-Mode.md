@@ -6,11 +6,11 @@ Rerouting a plugin source allows the developer to test real device features that
 
 1. Assign a language entry for "Dev Mode" in "Language Settings" page To enable developer mode option on the device or clear it to disable it. Remember to publish your changes and for the app to get the updated content for it enable / disable developer mode.
 
-![devMode-CP Setting](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/devMode/devMode-CP.png)
+![devMode-CP Setting](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/devMode/devMode-CP.png?c)
 
 2. Enable the developer mode option on the device by going to Menu => App Settings => (Developer Mode Option) 
 
-![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/devMode/devMode-Device.png)
+![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/devMode/devMode-Device.png?c)
 
 ## Rerouting Plugins:
 
@@ -22,8 +22,12 @@ Rerouting a plugin source allows the developer to test real device features that
 
 2. To reroute the source of plugin simply expand developer mode actions
 
-![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/devMode/devMode-Marker.png)
+![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/devMode/devMode-Marker.png?c)
 
 3. Click on the code "</>" icon and specify your web server url and the folder name that is hosted inside SDK/plugin/
 
-![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/devMode/devMode-Settings.png)
+![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/devMode/devMode-Settings.png?c)
+
+4. After specifying valid url and folder name your plugin should reload with your remote source code. You can apply changes to your plugin source code and hit the reload icon to view them instantly.
+
+> If your plugin does not load correctly make sure that the device can access your plugin source code by clicking the generated url and that you are hosting the SDK folder with the plugin being located in [your_base_url]/plugins.
