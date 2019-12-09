@@ -1,4 +1,4 @@
-App developer mode enables plugin developers to reroute their plugin source to use a remote version instead of the of the local version.
+App developer mode enables plugin developers to reroute their plugin source to use a remote version instead of the of the device local version.
 
 Rerouting a plugin source allows the developer to test real device features that cannot be tested inside the plugin tester. It also allows quick refresh for testing while developing without having to publish every time.
 
@@ -16,7 +16,7 @@ Rerouting a plugin source allows the developer to test real device features that
 
 1. After setting up your development environment ([How to setup your development environment](https://github.com/BuildFire/sdk/wiki/How-to-setup-your-development-environment)) you need to give access to your plugin source files by exposing SDK via a web server (HTTP / HTTPS).
 
-> You can use a simple web server such as node JS 'http-server' https://www.npmjs.com/package/http-server or 'ngrok' https://ngrok.com/ If your mobile device is not connected to the same network as your development environment.
+> You can use a simple web server such as node JS 'http-server' https://www.npmjs.com/package/http-server or 'ngrok' https://ngrok.com/ in front of your local server If your mobile device is not connected to the same network as your development environment.
 
 > Make sure that there is no firewall blocking incoming connections from the device to the server.
 
