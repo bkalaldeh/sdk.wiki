@@ -36,3 +36,10 @@ It also recommended to test your plugin on an app using light BuildFire color th
  
 You can also access the app theme programmatically by using 
 [buildfire.appearance.getAppTheme](https://github.com/BuildFire/sdk/wiki/How-to-use-Appearance#buildfireappearancegetappthemecallback) function.
+
+## Referencing Material Design
+You can reference Material Design JS and CSS files instead of having to include them in your plugin resources as following:
+
+`<link href="../../../styles/materialDesign/material-components-web@4.0.0.min.css" rel="stylesheet">`
+
+`<script src="../../../scripts/materialDesign/material-components-web@4.0.0.min.js" type="text/javascript"></script>`
