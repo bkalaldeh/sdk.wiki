@@ -1,8 +1,5 @@
 # Shared Local Storage 
 
-## Depercated
-> While `window.localStorage` is available to each plugin. It is secured to not be accessible to other plugins. However, there are scenarios where you would want to have a data shared and carried over from plugin to plugin. In this case one way to do this on the app level is `buildfire.localStorage`. All data will be saved on the device as a string. This data will persist even if the device is rebooted.
-
 LocalStorage works in isolated mode for plugins so that plugin instances don't share the same localStorage. This behavior is applied on the standard `window.localStorage` or using `buildfire.localStorage`.
 
 LocalStorage is limited to 2k (2048) characters in length for the plugin instance as a whole. If more storage is required consider using https://github.com/BuildFire/sdk/wiki/File-System-Services.
