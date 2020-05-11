@@ -5,11 +5,16 @@ LocalStorage works in isolated mode for plugins so that plugin instances don't s
 LocalStorage is limited to 2k (2048) characters in length for the plugin instance as a whole. If more storage is required consider using https://github.com/BuildFire/sdk/wiki/File-System-Services.
 
 ## Standard window.localStorage
+
+The following are the supported localStorage functions:
+
 `window.localStorage.getItem`
 
 `window.localStorage.setItem`
 
 `window.localStorage.removeItem`
+
+`window.localStorage.clear`
 
 > Please note that using indexed syntax `[]` is not supported and is not persisted in iOS. `setItem` and `getItem` should be used instead.
 
@@ -91,5 +96,23 @@ buildfire.localStorage.removeItem("myName", function(error,result){
           console.error("something went wrong!", error);   
      else
           console.log("value removed");
+});
+```
+
+## `buildfire.localStorage.clear(callback)`
+This method will remove all plugin's localStorage keys and values. It does not return any value. 
+### Parameters
+* callback (function) : this is the function that will be called with the operation is completed. 
+    *Parameters*
+    * error: if there is an error this will be set with the error object
+    * value: will return true if all went well.
+
+### Example
+```
+buildfire.localStorage.clear(function(error,result){
+     if(error)
+          console.error("something went wrong!", error);   
+     else
+          console.log("localStorage cleared");
 });
 ```
