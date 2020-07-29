@@ -1,5 +1,3 @@
-# User Tags
-
 This component allows the plugin developer to utilize user tags features inside plugins.
 
 To learn more about use tags please visit:
