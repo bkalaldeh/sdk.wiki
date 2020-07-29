@@ -1,6 +1,6 @@
 This component allows the plugin developer to utilize user tags features inside plugins.
 
-To learn more about use tags please visit:
+To learn more about user tags please visit:
 
 * [User Tags Management](https://learn.buildfire.com/en/articles/2263580-user-management-how-to-manage-your-app-s-user-tags)
 
